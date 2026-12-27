@@ -1,4 +1,6 @@
-# <img src="docs/branding/project-icon.png" width="44" alt=""> SecureOnboard Demo
+![SecureOnboard project preview](docs/branding/github-social-preview.png)
+
+# SecureOnboard Demo
 
 **Demonstrating Broken Access Control in Web APIs (Exploit → Impact → Fix)**
 

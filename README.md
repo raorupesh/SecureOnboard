@@ -310,3 +310,9 @@ This demo is designed to be self-contained and reproducible. All code is heavily
 ---
 
 **Built for security education** | **OWASP Top 10 2021: A01** | **Broken Access Control Demo**
+
+## Project guide
+
+[Business requirements](ENGINEERING.md#business-requirements) · [Architecture](ENGINEERING.md#architecture) · [SDLC](ENGINEERING.md#software-development-lifecycle) · [Future enhancements](ENGINEERING.md#future-enhancements)
+
+The [MIT license](LICENSE) covers original contributions by Rupeshwar Rao. Other contributors retain their rights. Third-party code, course materials, datasets, media and dependencies remain subject to their respective terms.
